@@ -706,3 +706,13 @@ docker compose config --quiet && echo "Compose config OK"
 ---
 
 *Released for educational and portfolio purposes.*
+
+## License
+
+Source code is licensed under the [MIT License](LICENSE). Dataset rights are separate.
+
+## Engineering skills and limitations
+
+- K-Means, robust scaling, PCA and logistic regression with stratified evaluation.
+- MLflow experiment tracking and model artifact persistence.
+- Predictions reproduce cluster-derived labels, not independently verified diagnoses. Fit preprocessing and clustering within training partitions for generalization evaluation.
